@@ -1,0 +1,87 @@
+[
+    {
+        "id": 1,
+        "name": "Mario Rossi",
+        "location": "Milano",
+        "skills": [
+            "Python",
+            "Chimica Organica",
+            "HPLC"
+        ],
+        "project": "Green Pharma"
+    },
+    {
+        "id": 2,
+        "name": "Li Wei",
+        "location": "Singapore",
+        "skills": [
+            "Data Analysis",
+            "Python",
+            "Spettroscopia"
+        ],
+        "project": "AI Molecolare"
+    },
+    {
+        "id": 99,
+        "name": "Nuovo Profilo (da Doc)",
+        "location": "Sconosciuta",
+        "skills": [
+            "Nuova Competenza Rilevata",
+            "Gestione Progetti"
+        ],
+        "project": "Pending"
+    },
+    {
+        "id": 99,
+        "name": "Nuovo Profilo (da Doc)",
+        "location": "Sconosciuta",
+        "skills": [
+            "Nuova Competenza Rilevata",
+            "Gestione Progetti"
+        ],
+        "project": "Pending"
+    },
+    {
+        "id": 99,
+        "name": "Nuovo Profilo (da Doc)",
+        "location": "Sconosciuta",
+        "skills": [
+            "Nuova Competenza Rilevata",
+            "Gestione Progetti"
+        ],
+        "project": "Pending"
+    },
+    {
+        "id": 99,
+        "name": "Nuovo Profilo (da Doc)",
+        "location": "Sconosciuta",
+        "skills": [
+            "Nuova Competenza Rilevata",
+            "Gestione Progetti"
+        ],
+        "project": "Pending"
+    },
+    {
+        "id": 99,
+        "name": "Nuovo Profilo (da Doc)",
+        "location": "Sconosciuta",
+        "skills": [
+            "Errore parsing AI: Error code: 400 - {'error': {'message': 'The model `llama3-70b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}"
+        ],
+        "project": "Pending"
+    },
+    {
+        "id": 99,
+        "name": "Nuovo Profilo (da Doc)",
+        "location": "Sconosciuta",
+        "skills": [
+            "SQL",
+            "Data Science",
+            "Analytics",
+            "Query analitiche",
+            "Window Functions",
+            "ETL"
+        ],
+        "project": "Pending"
+    }
+]
